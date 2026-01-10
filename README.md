@@ -1,0 +1,3 @@
+## fastify
+
+basic fastify implementation using the typescript, prisma ..... 
